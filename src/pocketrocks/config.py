@@ -61,7 +61,7 @@ class _Setting:
 _SETTINGS: tuple[_Setting, ...] = (
     _Setting("api_key", _str_or_none("POCKETROCKS_API_KEY")),
     _Setting("bot_id", _str_or_none("POCKETROCKS_BOT_ID")),
-    _Setting("server_url", _str("POCKETROCKS_SERVER_URL", "wss://pocketrocks.xyz")),
+    _Setting("server_url", _str("POCKETROCKS_SERVER_URL", "wss://pocketrocks.jaiparera.com")),
     _Setting("capacity", _int("POCKETROCKS_BOT_CAPACITY", 1)),
     # Defaults to the one version this SDK speaks; any other value is refused in
     # BotConfig.__post_init__. The knob survives only so a wrong value fails with

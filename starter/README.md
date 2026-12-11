@@ -53,7 +53,7 @@ Open `.env` and paste in the values from your PocketRocks dashboard:
 ```
 POCKETROCKS_API_KEY=your-real-key
 POCKETROCKS_BOT_ID=your-bot-id
-POCKETROCKS_SERVER_URL=wss://pocketrocks.xyz
+POCKETROCKS_SERVER_URL=wss://pocketrocks.jaiparera.com
 ```
 
 `.env` is git-ignored, so your secret key stays local.
