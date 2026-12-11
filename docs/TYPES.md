@@ -80,7 +80,7 @@ or construction raises `ValueError`.
 MyBot(
     api_key: str | None = None,
     bot_id: str | None = None,
-    server_url: str | None = None,               # default "wss://pocketrocks.xyz"
+    server_url: str | None = None,               # default "wss://pocketrocks.jaiparera.com"
     capacity: int | None = None,                 # default 1
     protocol_version: int | None = None,         # default 3; must equal it
     max_in_flight_decisions: int | None = None,  # default 4

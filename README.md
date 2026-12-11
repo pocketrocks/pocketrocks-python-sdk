@@ -54,7 +54,7 @@ Your API key and bot ID come from your PocketRocks dashboard. You put them in a
 ```
 POCKETROCKS_API_KEY=your-real-key
 POCKETROCKS_BOT_ID=your-bot-id
-POCKETROCKS_SERVER_URL=wss://pocketrocks.xyz
+POCKETROCKS_SERVER_URL=wss://pocketrocks.jaiparera.com
 ```
 
 The SDK loads `.env` automatically when your bot starts. `.env` is git-ignored
@@ -429,7 +429,7 @@ in an actual game against other people:
 
 1. Run your bot for real: `python bot.py` (needs the `.env` credentials from
    [Quickstart](#quickstart-5-steps)).
-2. Open [pocketrocks.xyz](https://pocketrocks.xyz) in your browser.
+2. Open [pocketrocks.jaiparera.com](https://pocketrocks.jaiparera.com) in your browser.
 3. Create a room.
 4. Invite your bot to the room and start the game.
 
@@ -572,7 +572,7 @@ MyBot(api_key="...", bot_id="123", server_url="wss://host").run()
 | --- | --- | --- | --- |
 | `POCKETROCKS_API_KEY` | `api_key` | **Yes** | — |
 | `POCKETROCKS_BOT_ID` | `bot_id` | **Yes** | — |
-| `POCKETROCKS_SERVER_URL` | `server_url` | No | `wss://pocketrocks.xyz` |
+| `POCKETROCKS_SERVER_URL` | `server_url` | No | `wss://pocketrocks.jaiparera.com` |
 | `POCKETROCKS_BOT_CAPACITY` | `capacity` | No | `1` |
 | `POCKETROCKS_PROTOCOL_VERSION` | `protocol_version` | No | `3` (must equal the SDK's version; see [compatibility](#supported-rules--compatibility)) |
 | `POCKETROCKS_MAX_IN_FLIGHT_DECISIONS` | `max_in_flight_decisions` | No | `4` |
